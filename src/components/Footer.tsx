@@ -79,7 +79,6 @@ export function Footer() {
       <div className="mx-auto mt-10 max-w-5xl border-t hairline px-5 pt-5 text-xs text-charcoal-muted sm:px-8">
         <p>
           © {new Date().getFullYear()} {BUSINESS.name} — {BUSINESS.subtitle} · Longué-Jumelles (49).
-          Visuels d’illustration d’ambiance non contractuels.
         </p>
       </div>
     </footer>

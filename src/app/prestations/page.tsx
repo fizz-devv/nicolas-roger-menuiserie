@@ -37,9 +37,6 @@ export default function PrestationsPage() {
               sizes="(max-width: 768px) 100vw, 45vw"
             />
           </div>
-          <p className="mt-1.5 text-[11px] text-charcoal-muted">
-            Illustration d’ambiance (non contractuelle)
-          </p>
         </div>
 
         <div className="md:col-span-7">
@@ -117,9 +114,6 @@ export default function PrestationsPage() {
               sizes="(max-width: 768px) 100vw, 45vw"
             />
           </div>
-          <p className="mt-1.5 text-[11px] text-charcoal-muted">
-            Illustration d’ambiance (non contractuelle)
-          </p>
         </div>
       </section>
     </div>

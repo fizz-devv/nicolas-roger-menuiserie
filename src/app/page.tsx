@@ -78,9 +78,6 @@ export default function HomePage() {
                   sizes="(max-width: 768px) 100vw, 50vw"
                 />
               </div>
-              <figcaption className="mt-2 text-right text-[11px] text-charcoal-muted">
-                Illustration d’ambiance (non contractuelle)
-              </figcaption>
             </figure>
           </div>
         </div>
